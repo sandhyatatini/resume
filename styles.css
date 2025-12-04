@@ -1,0 +1,20 @@
+.heading{
+    background-color: rgb(176, 172, 167);
+}
+table, th, td {
+    border: 1px solid #000;
+.text-center{
+    text-align: center;
+}
+.table-heading{
+    background-color: rgb(160, 207, 254);
+}
+.table-color{
+    background-color: rgb(248, 190, 253);
+}
+.table-c{
+    background-color: rgb(234, 163, 163);
+}
+.tables{
+    background-color: rgb(187, 242, 223);
+}
